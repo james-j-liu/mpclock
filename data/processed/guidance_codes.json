@@ -2282,6 +2282,30 @@
 "type": "interview",
 "v": 2
 },
+"1941885af0e422a5": {
+"blind": true,
+"date": "2026-12-16",
+"dir": {
+"higher": 0.4287,
+"lower": 0.009,
+"unchanged": 0.5623
+},
+"dir_ev": 0.4197,
+"ev": 0.3564,
+"focus": 0.776,
+"model": "nace-ai/drex-max-finance",
+"p": {
+"cut_25": 0.0195,
+"cut_50": 0.0049,
+"hike_25": 0.3285,
+"hike_50": 0.0286,
+"hold": 0.6186
+},
+"served_model": "nace-ai/drex-max-finance-20261110",
+"speaker": "Swati Dhingra",
+"type": "member_view",
+"v": 3
+},
 "196859111be14748": {
 "blind": true,
 "date": "2023-11-21",
@@ -3994,6 +4018,30 @@
 "speaker": "Andrew Bailey",
 "type": "testimony",
 "v": 2
+},
+"2c1ea941869b5c71": {
+"blind": true,
+"date": "2026-12-16",
+"dir": {
+"higher": 0.8315,
+"lower": 0.0053,
+"unchanged": 0.1633
+},
+"dir_ev": 0.8262,
+"ev": 0.7281,
+"focus": 0.866,
+"model": "nace-ai/drex-max-finance",
+"p": {
+"cut_25": 0.01,
+"cut_50": 0.0031,
+"hike_25": 0.6381,
+"hike_50": 0.0531,
+"hold": 0.2958
+},
+"served_model": "nace-ai/drex-max-finance-20261110",
+"speaker": "Sarah Breeden",
+"type": "member_view",
+"v": 3
 },
 "2c6afb1cd0bb290a": {
 "blind": true,
@@ -7748,6 +7796,30 @@
 "type": "speech",
 "v": 2
 },
+"57ab89c19d809e23": {
+"blind": true,
+"date": "2026-12-16",
+"dir": {
+"higher": 0.8061,
+"lower": 0.0042,
+"unchanged": 0.1897
+},
+"dir_ev": 0.802,
+"ev": 0.3508,
+"focus": 0.797,
+"model": "nace-ai/drex-max-finance",
+"p": {
+"cut_25": 0.0095,
+"cut_50": 0.0034,
+"hike_25": 0.3372,
+"hike_50": 0.0149,
+"hold": 0.6351
+},
+"served_model": "nace-ai/drex-max-finance-20261110",
+"speaker": "Huw Pill",
+"type": "member_view",
+"v": 3
+},
 "585e13f6e95fb72a": {
 "blind": true,
 "date": "2024-09-20",
@@ -8906,6 +8978,30 @@
 "type": "speech",
 "v": 2
 },
+"658e101ab39d6a34": {
+"blind": true,
+"date": "2026-12-16",
+"dir": {
+"higher": 0.6591,
+"lower": 0.0064,
+"unchanged": 0.3345
+},
+"dir_ev": 0.6527,
+"ev": 0.5082,
+"focus": 0.808,
+"model": "nace-ai/drex-max-finance",
+"p": {
+"cut_25": 0.0157,
+"cut_50": 0.0039,
+"hike_25": 0.4764,
+"hike_50": 0.0276,
+"hold": 0.4764
+},
+"served_model": "nace-ai/drex-max-finance-20261110",
+"speaker": "Clare Lombardelli",
+"type": "member_view",
+"v": 3
+},
 "65c03f6dd65d630a": {
 "blind": true,
 "date": "2015-07-14",
@@ -9689,6 +9785,30 @@
 "type": "testimony",
 "v": 2
 },
+"6d85a7c1e970bdcc": {
+"blind": true,
+"date": "2026-12-16",
+"dir": {
+"higher": 0.9559,
+"lower": 0.0019,
+"unchanged": 0.0422
+},
+"dir_ev": 0.954,
+"ev": 0.8541,
+"focus": 0.829,
+"model": "nace-ai/drex-max-finance",
+"p": {
+"cut_25": 0.0082,
+"cut_50": 0.0025,
+"hike_25": 0.7336,
+"hike_50": 0.0668,
+"hold": 0.189
+},
+"served_model": "nace-ai/drex-max-finance-20261110",
+"speaker": "Megan Greene",
+"type": "member_view",
+"v": 3
+},
 "6da94976f2400e44": {
 "blind": true,
 "date": "2026-04-29",
@@ -10244,6 +10364,30 @@
 "type": "speech",
 "v": 2
 },
+"76b12adcc12b2c30": {
+"blind": true,
+"date": "2026-12-16",
+"dir": {
+"higher": 0.9792,
+"lower": 0.0016,
+"unchanged": 0.0192
+},
+"dir_ev": 0.9776,
+"ev": 1.3921,
+"focus": 0.873,
+"model": "nace-ai/drex-max-finance",
+"p": {
+"cut_25": 0.0048,
+"cut_50": 0.0022,
+"hike_25": 0.5103,
+"hike_50": 0.4456,
+"hold": 0.0371
+},
+"served_model": "nace-ai/drex-max-finance-20261110",
+"speaker": "Catherine Mann",
+"type": "member_view",
+"v": 3
+},
 "77e5cef5df452fb6": {
 "blind": true,
 "date": "2026-11-09",
@@ -10729,6 +10873,30 @@
 "speaker": "Catherine L. Mann",
 "type": "speech",
 "v": 2
+},
+"7fe35c3db0b9df9c": {
+"blind": true,
+"date": "2026-12-16",
+"dir": {
+"higher": 0.8651,
+"lower": 0.0053,
+"unchanged": 0.1295
+},
+"dir_ev": 0.8598,
+"ev": 0.4991,
+"focus": 0.811,
+"model": "nace-ai/drex-max-finance",
+"p": {
+"cut_25": 0.0205,
+"cut_50": 0.0042,
+"hike_25": 0.4742,
+"hike_50": 0.0269,
+"hold": 0.4742
+},
+"served_model": "nace-ai/drex-max-finance-20261110",
+"speaker": "Andrew Bailey",
+"type": "member_view",
+"v": 3
 },
 "80344a8cc78d15cd": {
 "blind": true,
@@ -21694,6 +21862,30 @@
 "speaker": "Andrew Bailey",
 "type": "speech",
 "v": 2
+},
+"fe7262873960af08": {
+"blind": true,
+"date": "2026-12-16",
+"dir": {
+"higher": 0.9899,
+"lower": 0.0011,
+"unchanged": 0.009
+},
+"dir_ev": 0.9887,
+"ev": 0.9374,
+"focus": 0.848,
+"model": "nace-ai/drex-max-finance",
+"p": {
+"cut_25": 0.0042,
+"cut_50": 0.0019,
+"hike_25": 0.7761,
+"hike_50": 0.0847,
+"hold": 0.1331
+},
+"served_model": "nace-ai/drex-max-finance-20261110",
+"speaker": "Dave Ramsden",
+"type": "member_view",
+"v": 3
 },
 "fff80a22c66c538e": {
 "blind": true,
