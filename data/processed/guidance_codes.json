@@ -19112,6 +19112,45 @@
 "type": "member_view",
 "v": 3
 },
+"df25126a862a1041": {
+"blind": true,
+"date": "2026-12-17",
+"dir": {
+"higher": 0.6173,
+"lower": 0.0073,
+"unchanged": 0.3754
+},
+"dir_ev": 0.6099,
+"dir_ev_pass": 0.5176,
+"dir_pass": {
+"higher": 0.5282,
+"lower": 0.0106,
+"unchanged": 0.4612
+},
+"ev": 0.2802,
+"ev_pass": 0.2379,
+"focus": 0.676,
+"model": "nace-ai/drex-max-finance",
+"p": {
+"cut_25": 0.0166,
+"cut_50": 0.0036,
+"hike_25": 0.2684,
+"hike_50": 0.0178,
+"hold": 0.6936
+},
+"p_pass": {
+"cut_25": 0.0211,
+"cut_50": 0.005,
+"hike_25": 0.2426,
+"hike_50": 0.0131,
+"hold": 0.7181
+},
+"pass_chars": 598,
+"served_model": "nace-ai/drex-max-finance-20261110",
+"speaker": "Andrew Bailey",
+"type": "interview",
+"v": 2
+},
 "dfc927f12217a87f": {
 "blind": true,
 "date": "2019-06-26",

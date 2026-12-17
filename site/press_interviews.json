@@ -133,5 +133,62 @@
   "reason": "added to the corpus; it is scored in the next daily run",
   "corpus_id": "f4687c40227b87d9",
   "title": "Interview with reuters.com"
+ },
+ {
+  "submitted": "2026-12-17",
+  "issue": null,
+  "request_id": "web-mxrqncug-7wxew",
+  "urls": [
+   "https://www.bankofengland.co.uk/news/2026/december/the-governor-interview-transcript-17-december-2026"
+  ],
+  "outlet": "",
+  "date": "2026-12-17",
+  "member": "Andrew Bailey",
+  "detected": "date 2026-12-17 taken from the page; member Andrew Bailey detected from the text (5 mentions)",
+  "words": 1129,
+  "text_source": "https://www.bankofengland.co.uk/news/2026/december/the-governor-interview-transcript-17-december-2026",
+  "signal": {
+   "v": 2,
+   "model": "nace-ai/drex-max-finance",
+   "served_model": "nace-ai/drex-max-finance-20261110",
+   "blind": true,
+   "date": "2026-12-17",
+   "speaker": "Andrew Bailey",
+   "type": "interview",
+   "p": {
+    "cut_50": 0.0036,
+    "cut_25": 0.0166,
+    "hold": 0.6936,
+    "hike_25": 0.2684,
+    "hike_50": 0.0178
+   },
+   "ev": 0.2802,
+   "dir": {
+    "lower": 0.0073,
+    "unchanged": 0.3754,
+    "higher": 0.6173
+   },
+   "dir_ev": 0.6099,
+   "focus": 0.676,
+   "p_pass": {
+    "cut_50": 0.005,
+    "cut_25": 0.0211,
+    "hold": 0.7181,
+    "hike_25": 0.2426,
+    "hike_50": 0.0131
+   },
+   "ev_pass": 0.2379,
+   "dir_pass": {
+    "lower": 0.0106,
+    "unchanged": 0.4612,
+    "higher": 0.5282
+   },
+   "dir_ev_pass": 0.5176,
+   "pass_chars": 598
+  },
+  "status": "added",
+  "reason": "added to the corpus; it is scored in the next daily run",
+  "corpus_id": "df25126a862a1041",
+  "title": "Interview with bankofengland.co.uk"
  }
 ]
