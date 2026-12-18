@@ -5732,6 +5732,45 @@
 "type": "testimony",
 "v": 2
 },
+"3ce64a86df6d977b": {
+"blind": true,
+"date": "2026-12-18",
+"dir": {
+"higher": 0.9424,
+"lower": 0.003,
+"unchanged": 0.0546
+},
+"dir_ev": 0.9395,
+"dir_ev_pass": 0.9236,
+"dir_pass": {
+"higher": 0.9281,
+"lower": 0.0045,
+"unchanged": 0.0674
+},
+"ev": 1.3409,
+"ev_pass": 1.3055,
+"focus": 0.748,
+"model": "nace-ai/drex-max-finance",
+"p": {
+"cut_25": 0.0062,
+"cut_50": 0.0024,
+"hike_25": 0.4643,
+"hike_50": 0.4438,
+"hold": 0.0833
+},
+"p_pass": {
+"cut_25": 0.0078,
+"cut_50": 0.0027,
+"hike_25": 0.5081,
+"hike_50": 0.4053,
+"hold": 0.0761
+},
+"pass_chars": 9393,
+"served_model": "nace-ai/drex-max-finance-20261110",
+"speaker": "Catherine L. Mann",
+"type": "speech",
+"v": 2
+},
 "3d88069c43154504": {
 "blind": true,
 "date": "2014-10-15",

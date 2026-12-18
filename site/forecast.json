@@ -1,153 +1,153 @@
 {
  "second_meeting": {
-  "date": "2027-03-17",
+  "date": "2027-03-08",
   "scenarios": [
    {
     "december_bp": 25,
-    "p_december": 0.9031,
+    "p_december": 0.9032,
     "members": {
      "Andrew Bailey": {
-      "-1": 0.0161,
-      "0": 0.6185,
-      "1": 0.3625,
+      "-1": 0.0162,
+      "0": 0.6193,
+      "1": 0.3616,
       "2": 0.0029
      },
      "Sarah Breeden": {
-      "-1": 0.0061,
-      "0": 0.3703,
-      "1": 0.6151,
-      "2": 0.0085
+      "-1": 0.0062,
+      "0": 0.3712,
+      "1": 0.6142,
+      "2": 0.0084
      },
      "Swati Dhingra": {
-      "-1": 0.0177,
-      "0": 0.6415,
-      "1": 0.3382,
+      "-1": 0.0178,
+      "0": 0.6422,
+      "1": 0.3374,
       "2": 0.0026
      },
      "Megan Greene": {
       "-1": 0.0011,
-      "0": 0.097,
-      "1": 0.8493,
-      "2": 0.0527
+      "0": 0.0973,
+      "1": 0.8492,
+      "2": 0.0525
      },
      "Clare Lombardelli": {
       "-1": 0.004,
-      "0": 0.2769,
-      "1": 0.7054,
-      "2": 0.0138
+      "0": 0.2776,
+      "1": 0.7047,
+      "2": 0.0137
      },
      "Catherine Mann": {
       "-1": 0.0001,
-      "0": 0.02,
-      "1": 0.6744,
-      "2": 0.3055
+      "0": 0.0216,
+      "1": 0.6914,
+      "2": 0.2868
      },
      "Huw Pill": {
       "-1": 0.0046,
-      "0": 0.3048,
-      "1": 0.6787,
-      "2": 0.012
+      "0": 0.3056,
+      "1": 0.6779,
+      "2": 0.0119
      },
      "Dave Ramsden": {
-      "-1": 0.0033,
-      "0": 0.2406,
-      "1": 0.7398,
-      "2": 0.0162
+      "-1": 0.0034,
+      "0": 0.2413,
+      "1": 0.7392,
+      "2": 0.0161
      },
      "Alan Taylor": {
-      "-1": 0.0328,
-      "0": 0.6657,
-      "1": 0.2986,
+      "-1": 0.0329,
+      "0": 0.6661,
+      "1": 0.2981,
       "2": 0.003
      }
     },
     "decision": {
      "-25": 0.0007,
-     "0": 0.3129,
-     "25": 0.6836,
+     "0": 0.3139,
+     "25": 0.6827,
      "50": 0.0027
     }
    },
    {
     "december_bp": 0,
-    "p_december": 0.0882,
+    "p_december": 0.0881,
     "members": {
      "Andrew Bailey": {
       "-2": 0.0001,
       "-1": 0.0137,
-      "0": 0.7071,
-      "1": 0.278,
+      "0": 0.7075,
+      "1": 0.2774,
       "2": 0.0012
      },
      "Sarah Breeden": {
       "-2": 0.0,
       "-1": 0.005,
-      "0": 0.4523,
-      "1": 0.5376,
+      "0": 0.4528,
+      "1": 0.5371,
       "2": 0.005
      },
      "Swati Dhingra": {
       "-2": 0.0002,
       "-1": 0.015,
-      "0": 0.7247,
-      "1": 0.259,
+      "0": 0.7253,
+      "1": 0.2585,
       "2": 0.0011
      },
      "Megan Greene": {
       "-2": 0.0,
       "-1": 0.0009,
-      "0": 0.0978,
-      "1": 0.8526,
-      "2": 0.0487
+      "0": 0.098,
+      "1": 0.8525,
+      "2": 0.0486
      },
      "Clare Lombardelli": {
       "-2": 0.0,
       "-1": 0.0033,
-      "0": 0.3394,
-      "1": 0.6481,
+      "0": 0.34,
+      "1": 0.6476,
       "2": 0.0091
      },
      "Catherine Mann": {
       "-2": 0.0,
       "-1": 0.0002,
-      "0": 0.0166,
-      "1": 0.7337,
-      "2": 0.2495
+      "0": 0.018,
+      "1": 0.7483,
+      "2": 0.2336
      },
      "Huw Pill": {
       "-2": 0.0,
       "-1": 0.0038,
-      "0": 0.3717,
-      "1": 0.6167,
+      "0": 0.3722,
+      "1": 0.6162,
       "2": 0.0078
      },
      "Dave Ramsden": {
       "-2": 0.0,
       "-1": 0.0027,
-      "0": 0.2895,
-      "1": 0.6957,
-      "2": 0.0121
+      "0": 0.2901,
+      "1": 0.6951,
+      "2": 0.012
      },
      "Alan Taylor": {
       "-2": 0.0006,
-      "-1": 0.0547,
-      "0": 0.8375,
-      "1": 0.107,
+      "-1": 0.0546,
+      "0": 0.8377,
+      "1": 0.1068,
       "2": 0.0003
      }
     },
     "decision": {
      "-50": 0.0,
      "-25": 0.0008,
-     "0": 0.399,
-     "25": 0.5991,
+     "0": 0.3996,
+     "25": 0.5986,
      "50": 0.0011
     }
    }
   ],
   "note": "Conditional on each December outcome; members' latest words carried forward; no new data or market moves assumed; February is an MPR meeting."
  },
- "generated": "2026-12-17 15:57 UTC",
+ "generated": "2026-12-18 13:11 UTC",
  "last_meeting": {
   "date": "2026-12-16",
   "decision_bp": 0,
@@ -165,7 +165,7 @@
   }
  },
  "next_meeting": "2027-02-03",
- "as_of": "2026-12-17",
+ "as_of": "2026-12-18",
  "options_bp": [
   -25,
   0,
@@ -178,11 +178,11 @@
    "prev_vote": 1,
    "probs": {
     "-1": 0.0,
-    "0": 0.0029,
-    "1": 0.3667,
-    "2": 0.6304
+    "0": 0.0031,
+    "1": 0.3829,
+    "2": 0.6139
    },
-   "expected_bp": 40.7,
+   "expected_bp": 40.3,
    "features": {
     "prev_dev": 1.0,
     "pull": -0.556,
@@ -201,28 +201,28 @@
     "mpr_x_pace_est": 0.0,
     "first_move": 1.0,
     "first_x_mpr": 1.0,
-    "guidance": 0.392,
-    "signal_level": 1.392,
-    "g_pol_gap": 0.392,
-    "g_pol_lvl": 1.392,
+    "guidance": 0.376,
+    "signal_level": 1.376,
+    "g_pol_gap": 0.366,
+    "g_pol_lvl": 1.366,
     "g_oth_gap": 0.0,
     "g_oth_lvl": 0.0,
-    "direction": 0.978,
+    "direction": 0.966,
     "gov_pull": 0.0,
-    "signal_hedged": 0.0,
-    "guidance_hedged": 0.0,
-    "surprise": -0.162,
+    "signal_hedged": 0.125,
+    "guidance_hedged": 0.034,
+    "surprise": -0.159,
     "fed": 0.0,
     "ecb": 0.0,
-    "fx": 0.119,
-    "tone": 1.595,
-    "c_tone": 0.957,
+    "fx": 0.213,
+    "tone": 1.91,
+    "c_tone": 1.191,
     "vol_own": 0.25,
     "vol_rel": 0.417,
     "steady": 0.0
    },
    "surprise_data": 0.0,
-   "energy": -0.324,
+   "energy": -0.318,
    "contributions": {
     "prev_dev": 0.206,
     "pull": -1.132,
@@ -231,15 +231,16 @@
     "pace": -0.065,
     "moved_last": -0.0,
     "mpr_x_pace": 0.652,
-    "g_pol_gap": 0.627,
-    "g_pol_lvl": 1.602,
+    "g_pol_gap": 0.586,
+    "g_pol_lvl": 1.572,
     "g_oth_gap": 0.0,
     "g_oth_lvl": 0.0,
-    "surprise": -0.058
+    "surprise": -0.057
    },
-   "n_docs": 1,
+   "n_docs": 2,
    "doc_dates": [
-    "2026-12-16"
+    "2026-12-16",
+    "2026-12-18"
    ],
    "docs": [
     {
@@ -251,9 +252,19 @@
       "lower": 0.0016,
       "unchanged": 0.0192
      }
+    },
+    {
+     "date": "2026-12-18",
+     "type": "speech",
+     "signal": 1.3409,
+     "dir": {
+      "higher": 0.9424,
+      "lower": 0.003,
+      "unchanged": 0.0546
+     }
     }
    ],
-   "signal": 1.3921,
+   "signal": 1.3760954961729754,
    "record": [
     {
      "date": "2026-11-04",
@@ -296,12 +307,12 @@
      0.007
     ],
     "1": [
-     0.223,
-     0.624
+     0.232,
+     0.639
     ],
     "2": [
-     0.37,
-     0.775
+     0.355,
+     0.766
     ]
    }
   },
@@ -311,8 +322,8 @@
    "probs": {
     "-1": 0.0004,
     "0": 0.0311,
-    "1": 0.8338,
-    "2": 0.1348
+    "1": 0.8337,
+    "2": 0.1349
    },
    "expected_bp": 27.6,
    "features": {
@@ -343,18 +354,18 @@
     "gov_pull": 0.0,
     "signal_hedged": 0.0,
     "guidance_hedged": -0.0,
-    "surprise": -0.162,
+    "surprise": -0.159,
     "fed": 0.0,
     "ecb": 0.0,
-    "fx": 0.119,
-    "tone": 1.522,
-    "c_tone": 0.957,
+    "fx": 0.213,
+    "tone": 1.538,
+    "c_tone": 1.191,
     "vol_own": 0.083,
     "vol_rel": 0.583,
     "steady": 0.0
    },
    "surprise_data": 0.0,
-   "energy": -0.324,
+   "energy": -0.318,
    "contributions": {
     "prev_dev": 0.206,
     "pull": -1.132,
@@ -367,7 +378,7 @@
     "g_pol_lvl": 0.983,
     "g_oth_gap": 0.0,
     "g_oth_lvl": 0.0,
-    "surprise": -0.058
+    "surprise": -0.057
    },
    "n_docs": 1,
    "doc_dates": [
@@ -442,8 +453,8 @@
    "prev_vote": 1,
    "probs": {
     "-1": 0.0013,
-    "0": 0.1016,
-    "1": 0.8549,
+    "0": 0.1014,
+    "1": 0.855,
     "2": 0.0423
    },
    "expected_bp": 23.5,
@@ -475,18 +486,18 @@
     "gov_pull": -0.568,
     "signal_hedged": 0.0,
     "guidance_hedged": -0.0,
-    "surprise": -0.162,
+    "surprise": -0.159,
     "fed": 0.0,
     "ecb": 0.0,
-    "fx": 0.119,
-    "tone": 1.447,
-    "c_tone": 0.957,
+    "fx": 0.213,
+    "tone": 1.456,
+    "c_tone": 1.191,
     "vol_own": 0.083,
     "vol_rel": 0.417,
     "steady": 0.0
    },
    "surprise_data": 0.0,
-   "energy": -0.324,
+   "energy": -0.318,
    "contributions": {
     "prev_dev": 0.206,
     "pull": -1.132,
@@ -499,7 +510,7 @@
     "g_pol_lvl": 0.585,
     "g_oth_gap": 0.0,
     "g_oth_lvl": 0.0,
-    "surprise": -0.058
+    "surprise": -0.057
    },
    "n_docs": 1,
    "doc_dates": [
@@ -574,8 +585,8 @@
    "prev_vote": 0,
    "probs": {
     "-1": 0.0005,
-    "0": 0.0884,
-    "1": 0.8846,
+    "0": 0.0883,
+    "1": 0.8847,
     "2": 0.0265
    },
    "expected_bp": 23.4,
@@ -607,18 +618,18 @@
     "gov_pull": 0.432,
     "signal_hedged": 0.0,
     "guidance_hedged": 0.0,
-    "surprise": -0.162,
+    "surprise": -0.159,
     "fed": 0.0,
     "ecb": 0.0,
-    "fx": 0.119,
+    "fx": 0.213,
     "tone": 0.641,
-    "c_tone": 0.957,
+    "c_tone": 1.191,
     "vol_own": 0.417,
     "vol_rel": 0.417,
     "steady": 0.0
    },
    "surprise_data": 0.0,
-   "energy": -0.324,
+   "energy": -0.318,
    "contributions": {
     "prev_dev": 0.0,
     "pull": 0.906,
@@ -631,7 +642,7 @@
     "g_pol_lvl": 1.079,
     "g_oth_gap": 0.0,
     "g_oth_lvl": 0.0,
-    "surprise": -0.058
+    "surprise": -0.057
    },
    "n_docs": 1,
    "doc_dates": [
@@ -649,7 +660,7 @@
      }
     }
    ],
-   "signal": 0.9374000000000001,
+   "signal": 0.9374,
    "record": [
     {
      "date": "2026-11-04",
@@ -689,7 +700,7 @@
     ],
     "0": [
      0.047,
-     0.185
+     0.184
     ],
     "1": [
      0.8,
@@ -706,8 +717,8 @@
    "prev_vote": 1,
    "probs": {
     "-1": 0.0013,
-    "0": 0.107,
-    "1": 0.8517,
+    "0": 0.1068,
+    "1": 0.8518,
     "2": 0.04
    },
    "expected_bp": 23.3,
@@ -739,18 +750,18 @@
     "gov_pull": -0.568,
     "signal_hedged": 0.0,
     "guidance_hedged": -0.0,
-    "surprise": -0.162,
+    "surprise": -0.159,
     "fed": 0.0,
     "ecb": 0.0,
-    "fx": 0.119,
+    "fx": 0.213,
     "tone": 0.167,
-    "c_tone": 0.957,
+    "c_tone": 1.191,
     "vol_own": 0.083,
     "vol_rel": 0.583,
     "steady": 0.0
    },
    "surprise_data": 0.0,
-   "energy": -0.324,
+   "energy": -0.318,
    "contributions": {
     "prev_dev": 0.206,
     "pull": -1.132,
@@ -763,7 +774,7 @@
     "g_pol_lvl": 0.404,
     "g_oth_gap": 0.0,
     "g_oth_lvl": 0.0,
-    "surprise": -0.058
+    "surprise": -0.057
    },
    "n_docs": 1,
    "doc_dates": [
@@ -838,8 +849,8 @@
    "prev_vote": 0,
    "probs": {
     "-1": 0.0009,
-    "0": 0.1469,
-    "1": 0.8371,
+    "0": 0.1468,
+    "1": 0.8373,
     "2": 0.0151
    },
    "expected_bp": 21.7,
@@ -871,18 +882,18 @@
     "gov_pull": 0.432,
     "signal_hedged": 0.0,
     "guidance_hedged": 0.0,
-    "surprise": -0.162,
+    "surprise": -0.159,
     "fed": 0.0,
     "ecb": 0.0,
-    "fx": 0.119,
+    "fx": 0.213,
     "tone": 0.474,
-    "c_tone": 0.957,
+    "c_tone": 1.191,
     "vol_own": 0.5,
     "vol_rel": 0.333,
     "steady": 0.0
    },
    "surprise_data": 0.0,
-   "energy": -0.324,
+   "energy": -0.318,
    "contributions": {
     "prev_dev": 0.0,
     "pull": 0.906,
@@ -895,7 +906,7 @@
     "g_pol_lvl": 0.838,
     "g_oth_gap": 0.0,
     "g_oth_lvl": 0.0,
-    "surprise": -0.058
+    "surprise": -0.057
    },
    "n_docs": 1,
    "doc_dates": [
@@ -970,11 +981,11 @@
    "prev_vote": 0,
    "probs": {
     "-1": 0.0022,
-    "0": 0.3037,
-    "1": 0.6881,
+    "0": 0.3034,
+    "1": 0.6884,
     "2": 0.006
    },
-   "expected_bp": 17.4,
+   "expected_bp": 17.5,
    "features": {
     "prev_dev": 0.0,
     "pull": 0.444,
@@ -1003,18 +1014,18 @@
     "gov_pull": 0.0,
     "signal_hedged": 0.0,
     "guidance_hedged": 0.0,
-    "surprise": -0.162,
+    "surprise": -0.159,
     "fed": 0.0,
     "ecb": 0.0,
-    "fx": 0.119,
+    "fx": 0.213,
     "tone": 0.382,
-    "c_tone": 0.957,
+    "c_tone": 1.191,
     "vol_own": 0.5,
     "vol_rel": 0.0,
     "steady": 1.0
    },
    "surprise_data": 0.0,
-   "energy": -0.324,
+   "energy": -0.318,
    "contributions": {
     "prev_dev": 0.0,
     "pull": 0.906,
@@ -1027,7 +1038,7 @@
     "g_pol_lvl": 0.448,
     "g_oth_gap": 0.0,
     "g_oth_lvl": 0.0,
-    "surprise": -0.058
+    "surprise": -0.057
    },
    "n_docs": 2,
    "doc_dates": [
@@ -1113,11 +1124,11 @@
    "prev_vote": 0,
    "probs": {
     "-1": 0.0024,
-    "0": 0.3228,
-    "1": 0.6692,
+    "0": 0.3226,
+    "1": 0.6695,
     "2": 0.0055
    },
-   "expected_bp": 16.9,
+   "expected_bp": 17.0,
    "features": {
     "prev_dev": 0.0,
     "pull": 0.444,
@@ -1146,18 +1157,18 @@
     "gov_pull": 0.0,
     "signal_hedged": 0.0,
     "guidance_hedged": 0.0,
-    "surprise": -0.162,
+    "surprise": -0.159,
     "fed": 0.0,
     "ecb": 0.0,
-    "fx": 0.119,
+    "fx": 0.213,
     "tone": 0.75,
-    "c_tone": 0.957,
+    "c_tone": 1.191,
     "vol_own": 0.25,
     "vol_rel": 0.417,
     "steady": 0.0
    },
    "surprise_data": 0.0,
-   "energy": -0.324,
+   "energy": -0.318,
    "contributions": {
     "prev_dev": 0.0,
     "pull": 0.906,
@@ -1170,7 +1181,7 @@
     "g_pol_lvl": 0.41,
     "g_oth_gap": 0.0,
     "g_oth_lvl": 0.0,
-    "surprise": -0.058
+    "surprise": -0.057
    },
    "n_docs": 1,
    "doc_dates": [
@@ -1244,9 +1255,9 @@
    "member": "Alan Taylor",
    "prev_vote": 0,
    "probs": {
-    "-1": 0.0065,
-    "0": 0.5558,
-    "1": 0.4356,
+    "-1": 0.0064,
+    "0": 0.5556,
+    "1": 0.4359,
     "2": 0.0021
    },
    "expected_bp": 10.8,
@@ -1278,18 +1289,18 @@
     "gov_pull": 0.0,
     "signal_hedged": 0.0,
     "guidance_hedged": 0.0,
-    "surprise": -0.162,
+    "surprise": -0.159,
     "fed": 0.0,
     "ecb": 0.0,
-    "fx": 0.119,
+    "fx": 0.213,
     "tone": 0.0,
-    "c_tone": 0.957,
+    "c_tone": 1.191,
     "vol_own": 0.25,
     "vol_rel": 0.417,
     "steady": 0.0
    },
    "surprise_data": 0.0,
-   "energy": -0.324,
+   "energy": -0.318,
    "contributions": {
     "prev_dev": 0.0,
     "pull": 0.906,
@@ -1302,7 +1313,7 @@
     "g_pol_lvl": 0.0,
     "g_oth_gap": 0.0,
     "g_oth_lvl": 0.0,
-    "surprise": -0.058
+    "surprise": -0.057
    },
    "n_docs": 0,
    "doc_dates": [],
@@ -1347,7 +1358,7 @@
     ],
     "0": [
      0.413,
-     0.711
+     0.71
     ],
     "1": [
      0.281,
@@ -1362,8 +1373,8 @@
  ],
  "decision": {
   "-25": 0.0001,
-  "0": 0.0882,
-  "25": 0.9031,
+  "0": 0.0881,
+  "25": 0.9032,
   "50": 0.0087
  },
  "decision_range": {
@@ -1389,10 +1400,10 @@
   "surprises": {},
   "surprise_detail": [],
   "markets": {
-   "brent": -1.57,
-   "gas": -4.917,
-   "energy": -0.324,
-   "fx": 0.119,
+   "brent": -0.35,
+   "gas": -6.003,
+   "energy": -0.318,
+   "fx": 0.213,
    "fed": 0.0,
    "ecb": 0.0
   },
@@ -2651,7 +2662,7 @@
    }
   },
   "recent": {
-   "since": "2021-12-17",
+   "since": "2021-12-18",
    "log_loss": 0.955,
    "brier": 0.4844,
    "vote_hit": 0.6797,
