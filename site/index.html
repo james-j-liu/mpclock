@@ -868,6 +868,38 @@ function renderForecast(){
     '. These cover uncertainty in the model\'s estimates only, not news still to come before the meeting.</p>'; }
   h+='<p class="note">Members\' votes are simulated as moving together'+(f.correlation!=null?' (correlation '+(+f.correlation).toFixed(1)+', chosen so past Committee decisions are best predicted)':'')+': common news pushes everyone the same way, so the Committee odds are less sharp than if each member voted independently.</p></div>';
 
+  // last meeting: final forecast vs what each member voted
+  if(f.scorecard && f.scorecard.length){
+    const sc=f.scorecard[0], S=sc.summary, D=sc.decision;
+    const so=Object.keys(D.predicted).filter(o=>D.predicted[o]>=0.005 || sc.members.some(m=>m.actual*25==+o || (m.probs[String(+o/25)]||0)>=0.01)).sort((a,b)=>a-b);
+    const splitTxt=Object.entries(D.split).sort((a,b)=>b[1]-a[1]).map(([o,n])=>n+' '+esc(bpLabel(o))).join(', ');
+    h+='<div class="card"><h3>Last meeting ('+fmtDate(sc.meeting)+'): final forecast vs outcome</h3>';
+    h+='<p>The last forecast before the decision was announced ('+esc(sc.forecast_generated)+'), against how each member voted. '+
+       '<b>Decision: '+esc(bpLabel(D.actual_bp))+'</b> ('+esc(splitTxt)+'). The forecast gave it '+pct(D.p_actual)+
+       (D.range&&D.range[String(D.actual_bp)]?' (80% range '+pct(D.range[String(D.actual_bp)][0])+'–'+pct(D.range[String(D.actual_bp)][1])+')':'')+
+       '; its most likely outcome was '+esc(bpLabel(D.most_likely_bp))+' '+pct(D.predicted[String(D.most_likely_bp)])+' — '+(D.hit?'<span class="pos">right</span>':'<span class="neg">wrong</span>')+'.</p>';
+    h+='<p><b>Members: '+S.hits+' of '+S.n+'</b> most likely votes right (repeating each member\'s last vote: '+S.repeat_last_vote_hits+' of '+S.n+'); '+
+       'average probability on the vote actually cast '+pct(S.mean_p_actual)+'; log loss '+(+S.log_loss).toFixed(3)+'.</p>';
+    h+='<div class="scroll"><table class="t"><thead><tr><th class="l">Member</th><th>Previous vote</th>';
+    for(const o of so) h+='<th>'+esc(bpLabel(o))+'</th>';
+    h+='<th>Most likely</th><th>Voted</th><th>P(vote cast)</th><th></th></tr></thead><tbody>';
+    for(const m of sc.members){
+      h+='<tr><td class="l">'+esc(m.member)+'</td><td>'+esc(bpLabel(m.prev_vote*25))+'</td>';
+      for(const o of so){const k=String(+o/25), p=m.probs[k]||0, mine=(m.actual==+k);
+        const rg=(m.ranges||{})[k];
+        h+='<td class="pcell"'+(mine?' style="outline:2px solid var(--ink,#222);outline-offset:-2px"':'')+'><span class="bar" style="width:'+(100*p)+'%;background:'+optColor(o)+'"></span><span class="v">'+pct(p,p<0.1&&p>0?1:0)+
+          (rg&&p>=0.05?'<br><span class="note" style="font-size:10.5px" title="80% range">'+pct(rg[0])+'–'+pct(rg[1])+'</span>':'')+'</span></td>';}
+      h+='<td>'+esc(bpLabel(m.predicted*25))+'</td><td><b>'+esc(bpLabel(m.actual*25))+'</b></td><td>'+pct(m.p_actual)+'</td><td class="'+(m.hit?'pos':'neg')+'">'+(m.hit?'✓':'✗')+'</td></tr>';
+    }
+    h+='</tbody></table></div>';
+    if(D.median_of_most_likely_bp!=null && D.median_of_most_likely_bp!=D.most_likely_bp)
+      h+='<p class="note">The median of the members\' single most likely votes was '+esc(bpLabel(D.median_of_most_likely_bp))+', yet the Committee forecast leaned '+esc(bpLabel(D.most_likely_bp))+': several members sat close to 50/50, and the decision only needed one of them to switch. Most likely votes can all be right while the decision was close to a coin flip.</p>';
+    if(f.scorecard.length>1){
+      h+='<p class="note">Earlier meetings: '+f.scorecard.slice(1).map(x=>fmtDate(x.meeting)+' — members '+x.summary.hits+'/'+x.summary.n+', decision '+esc(bpLabel(x.decision.actual_bp))+' given '+pct(x.decision.p_actual)).join(' · ')+'</p>';
+    }
+    h+='<p class="note">The outlined cell is the vote each member actually cast. A forecast is kept for each meeting; the last one made before the announcement is the one scored.</p></div>';
+  }
+
   // members
   h+='<div class="card"><h3>Members — probability of each vote</h3><div class="scroll"><table class="t"><thead><tr><th class="l">Member</th><th>Last vote</th>';
   for(const o of opts) h+='<th>'+esc(bpLabel(o))+'</th>';
