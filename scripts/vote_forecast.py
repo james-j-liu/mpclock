@@ -237,6 +237,74 @@ def second_meeting(ctx, model, chosen, last, members_out, dec_dist, nxt):
                     "no new data or market moves assumed; February is an MPR meeting."}
 
 
+# ---- forecast record and scorecard ---------------------------------------------------
+# Each run saves its forecast under the meeting it is for; the last run before the
+# decision is announced (the next meeting switches once the minutes are in) is then the
+# final forecast for that meeting. Once the votes are in, the scorecard compares them.
+ARCHIVE = ROOT / "data/processed/forecast_archive"
+
+
+def archive_forecast(out: dict) -> None:
+    ARCHIVE.mkdir(parents=True, exist_ok=True)
+    snap = {"meeting": out["next_meeting"], "generated": out["generated"], "as_of": out["as_of"],
+            "options_bp": out["options_bp"], "decision": out["decision"],
+            "decision_range": out.get("decision_range"),
+            "members": [{"member": m["member"], "prev_vote": m["prev_vote"], "probs": m["probs"],
+                         "ranges": m.get("ranges"), "expected_bp": m["expected_bp"]} for m in out["members"]]}
+    (ARCHIVE / f"{out['next_meeting']}.json").write_text(json.dumps(snap, indent=1), encoding="utf-8")
+
+
+def scorecard(ctx) -> list[dict]:
+    """Final forecast vs realised votes, for every archived meeting that has happened,
+    newest first."""
+    import math
+    held = {m.date: m for m in ctx.meetings}
+    out = []
+    for f in sorted(ARCHIVE.glob("*.json"), reverse=True) if ARCHIVE.exists() else []:
+        snap = json.loads(f.read_text(encoding="utf-8"))
+        mt = held.get(snap["meeting"])
+        if mt is None:
+            continue
+        rows, ll, hits, base_hits, p_act = [], 0.0, 0, 0, []
+        for m in snap["members"]:
+            if m["member"] not in mt.votes:
+                continue
+            actual = int(mt.votes[m["member"]])
+            probs = {int(k): float(v) for k, v in m["probs"].items()}
+            top = max(probs, key=probs.get)
+            pa = probs.get(actual, 0.0)
+            hits += top == actual
+            base_hits += m["prev_vote"] == actual
+            ll += -math.log(max(pa, 1e-4))
+            p_act.append(pa)
+            rows.append({"member": m["member"], "prev_vote": m["prev_vote"], "probs": m["probs"],
+                         "ranges": m.get("ranges"), "predicted": top, "actual": actual,
+                         "p_actual": round(pa, 4), "hit": top == actual})
+        n = len(rows)
+        if not n:
+            continue
+        dec = {int(k): float(v) for k, v in snap["decision"].items()}
+        actual_bp = mt.decision * 25
+        top_dec = max(dec, key=dec.get)
+        split = {}
+        for r in rows:
+            split[r["actual"] * 25] = split.get(r["actual"] * 25, 0) + 1
+        # the median of the members' single most likely votes: not the same thing as the
+        # most likely decision when several members sit close to 50/50
+        mids = sorted(r["predicted"] for r in rows)
+        median_top = mids[(len(mids) - 1) // 2] * 25 if len(mids) % 2 else None
+        out.append({"meeting": snap["meeting"], "forecast_generated": snap["generated"],
+                    "decision": {"predicted": snap["decision"], "range": snap.get("decision_range"),
+                                 "most_likely_bp": top_dec, "actual_bp": actual_bp,
+                                 "p_actual": round(dec.get(actual_bp, 0.0), 4), "hit": top_dec == actual_bp,
+                                 "median_of_most_likely_bp": median_top,
+                                 "split": {str(k): v for k, v in sorted(split.items())}},
+                    "members": sorted(rows, key=lambda r: (-r["actual"], -r["p_actual"])),
+                    "summary": {"n": n, "hits": hits, "repeat_last_vote_hits": base_hits,
+                                "mean_p_actual": round(sum(p_act) / n, 4), "log_loss": round(ll / n, 4)}})
+    return out
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--no-backtest", action="store_true")
@@ -385,6 +453,8 @@ def main():
                   "cutpoints": [round(float(c), 3) for c in model.cuts]},
         "backtest": report,
     }
+    archive_forecast(out)
+    out["scorecard"] = scorecard(ctx)
     Path(args.out).write_text(json.dumps(out, indent=1), encoding="utf-8")
     from mpclock.forecast.data_vs_mpr import build as build_dvm
     (ROOT / "site/data_vs_mpr.json").write_text(json.dumps(build_dvm(ctx.inputs)), encoding="utf-8")

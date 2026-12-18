@@ -30,3 +30,5 @@ classify*.log
 !data/processed/guidance_codes.json
 !data/processed/press_interviews.json
 !data/processed/vote_model.json
+# each meeting's final vote forecast, for the forecast-vs-outcome scorecard
+!data/processed/forecast_archive/
