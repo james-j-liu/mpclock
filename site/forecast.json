@@ -147,7 +147,7 @@
   ],
   "note": "Conditional on each December outcome; members' latest words carried forward; no new data or market moves assumed; February is an MPR meeting."
  },
- "generated": "2026-12-19 12:41 UTC",
+ "generated": "2026-12-20 12:48 UTC",
  "last_meeting": {
   "date": "2026-12-16",
   "decision_bp": 0,
@@ -165,7 +165,7 @@
   }
  },
  "next_meeting": "2027-02-03",
- "as_of": "2026-12-19",
+ "as_of": "2026-12-20",
  "options_bp": [
   -25,
   0,
@@ -264,7 +264,7 @@
      }
     }
    ],
-   "signal": 1.3760954961729754,
+   "signal": 1.3760954961729757,
    "record": [
     {
      "date": "2026-11-04",
@@ -2662,7 +2662,7 @@
    }
   },
   "recent": {
-   "since": "2021-12-19",
+   "since": "2021-12-20",
    "log_loss": 0.955,
    "brier": 0.4844,
    "vote_hit": 0.6797,
